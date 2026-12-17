@@ -1,72 +1,90 @@
 ---
 /*
- * Logo: the Gravitate Center mark beside the name.
+ * Logo: the official Gravitate Center logo, as inline SVG in `currentColor`
+ * (logo blue by default, white when `inverse`).
  *
- * TEMPORARY: the mark is a raster cut-out from the slide template background
- * (src/assets/brand/logo-mark.png, an alpha mask), tinted with CSS so one file
- * serves both the blue and the white (inverse) versions. Replace it with the
- * official SVG logo when it is available.
+ * Source: __Gravitate_Center_Logo/Gravitate Centre_Logo.pdf (vector paths
+ * extracted unchanged; the supplied .svg files were empty). Two layouts:
+ * - default: the mark beside the "Gravitate Center" wordmark, for the header.
+ *   This horizontal arrangement is composed from the official parts; the
+ *   designers supplied only the stacked version.
+ * - stacked: the full official logo, including "for Trusted Health Information".
+ *
+ * The SVGs are decorative here: the surrounding link carries the accessible name.
  */
-import mark from '../assets/brand/logo-mark.png';
+import Mark from '../assets/brand/logo-mark.svg';
+import Wordmark from '../assets/brand/logo-wordmark.svg';
+import Stacked from '../assets/brand/logo-stacked.svg';
 
 interface Props {
   inverse?: boolean;
+  stacked?: boolean;
 }
-const { inverse = false } = Astro.props;
+const { inverse = false, stacked = false } = Astro.props;
 ---
 
-<span class:list={['logo', { 'logo--inverse': inverse }]}>
-  <span class="logo__mark" style={`--logo-mark: url(${mark.src})`} aria-hidden="true"></span>
-  <span class="logo__text">Gravitate Center</span>
+<span class:list={['logo', { 'logo--inverse': inverse, 'logo--stacked': stacked }]}>
+  {
+    stacked ? (
+      <Stacked class="logo__stacked" aria-hidden="true" focusable="false" />
+    ) : (
+      <>
+        <Mark class="logo__mark" aria-hidden="true" focusable="false" />
+        <Wordmark class="logo__wordmark" aria-hidden="true" focusable="false" />
+      </>
+    )
+  }
 </span>
 
 <style>
   .logo {
     display: inline-flex;
     align-items: center;
-    gap: 0.6rem;
-    color: var(--blue-deep);
+    gap: 0.55rem;
+    color: var(--blue-brand);
   }
 
   .logo--inverse {
     color: var(--white);
   }
 
-  .logo__mark {
-    width: 2.5rem;
-    height: 2.5rem;
+  .logo svg {
+    display: block;
     flex: none;
-    background: var(--blue-brand);
-    mask: var(--logo-mark) center / contain no-repeat;
   }
 
-  .logo--inverse .logo__mark {
-    background: var(--white);
+  .logo__mark {
+    height: 2.75rem;
+    width: auto;
+  }
+
+  .logo__wordmark {
+    height: 1.2rem;
+    width: auto;
+  }
+
+  .logo__stacked {
+    width: 13rem;
+    height: auto;
   }
 
   @media (forced-colors: active) {
-    .logo__mark {
-      forced-color-adjust: none;
-      background: CanvasText;
+    .logo {
+      color: CanvasText;
     }
-  }
-
-  .logo__text {
-    font-family: var(--font-display-stack);
-    font-size: 1.6rem;
-    font-weight: 600;
-    letter-spacing: -0.01em;
-    line-height: 1;
   }
 
   @media (max-width: 30em) {
-    .logo__mark {
-      width: 2rem;
-      height: 2rem;
+    .logo {
+      gap: 0.45rem;
     }
 
-    .logo__text {
-      font-size: 1.3rem;
+    .logo__mark {
+      height: 2.1rem;
+    }
+
+    .logo__wordmark {
+      height: 0.9rem;
     }
   }
 </style>

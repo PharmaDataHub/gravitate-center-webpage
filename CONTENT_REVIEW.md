@@ -52,6 +52,6 @@ Publication dates for the three published updates are placeholders for the launc
 
 ## Brand
 
-- The logo mark in `src/components/Logo.astro` is a **temporary** raster cut-out from the slide template (`src/assets/brand/logo-mark.png`). Replace it with the official SVG logo (colour and white versions) when available. The favicon (`public/favicon.svg`) is still the old provisional mark.
+- The logo is the official one, rebuilt as SVG from `__Gravitate_Center_Logo/Gravitate Centre_Logo.pdf` (the supplied `.svg` files were empty: an email filter had stripped them). `src/assets/brand/` holds the mark, the wordmark and the stacked logo, all in `currentColor`. **To confirm with the designers:** the header uses mark + wordmark side by side, a horizontal arrangement composed from the official parts (only the stacked version was supplied). The favicon is the mark alone; at 16px it is faint.
 - The social sharing image `public/social-card.png` is generated from `scripts/art/social-card.svg`. Regenerate it if the tagline or logo changes (`rsvg-convert -w 1200 -h 630 scripts/art/social-card.svg -o public/social-card.png`).
 - Tagline: "Trusted health information, shaped with the people who use it." Confirm or replace in `src/config/site.ts`.

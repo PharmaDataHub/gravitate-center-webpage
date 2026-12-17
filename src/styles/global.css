@@ -1,22 +1,22 @@
 /*
  * Gravitate Center design system
- * 2+1 palette from the Gravitate Center slide template: two core blues + one
- * orange accent, on neutral backgrounds. The template blue (#238CBD) and
- * logo coral (#F17A63) are kept for graphics and fills; text uses shades that
- * pass WCAG AA. Contrast ratios for each text/background pair are in DESIGN.md.
+ * 2+1 palette: two core blues + one orange accent, on neutral backgrounds.
+ * The blues come from the official logo (#1477B1, the only logo colour); the
+ * coral accent comes from the slide template, not the logo. Text uses shades
+ * that pass WCAG AA. Contrast ratios for each pair are in DESIGN.md.
  */
 
 :root {
   /* Core palette */
   --blue-deep: #08263a; /* primary: headings, navigation, footer, strong bands */
-  --blue: #1a6f9b; /* secondary: links, interactive elements (AA-safe shade of the template blue) */
-  --orange: #f17a63; /* accent: focal points and selected CTAs only (coral from the logo heart) */
+  --blue: #126ba0; /* secondary: links, interactive elements (logo blue, darkened to pass AA on tints) */
+  --orange: #f17a63; /* accent: focal points and selected CTAs only (soft coral; template accent) */
 
   /* Tonal variations (derived from the core colours only) */
-  --blue-brand: #238cbd; /* template blue: illustrations and graphics only, never text */
+  --blue-brand: #1477b1; /* logo blue: logo, illustrations and graphics (4.9:1 on white) */
   --blue-deep-90: #0f354c; /* hover on deep blue */
   --blue-deep-80: #163f58; /* raised surface on deep blue */
-  --blue-dark: #155a7e; /* link hover / pressed */
+  --blue-dark: #0e5680; /* link hover / pressed */
   --blue-light: #8ccbea; /* links and accents on deep blue */
   --blue-tint: #dceef7; /* subtle fills, illustration */
   --blue-line: #c3dae7; /* rules and borders on light backgrounds */

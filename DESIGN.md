@@ -8,14 +8,14 @@ The tone is editorial rather than SaaS: a serif display face (Newsreader), a civ
 
 ## The 2+1 palette
 
-Derived from the Gravitate Center slide template (blue and orange variant). The template's blue `#238CBD` falls below 4.5:1 for normal text on white, so text and buttons use an AA-safe shade of it, and the template blue itself is kept for graphics. The template's title orange (`#FD5427`) read as too harsh on screen, so the accent is the softer coral from the logo's heart.
+The blues come from the official logo, which uses one colour only: `#1477B1` (CMYK 85/45/10/0, sRGB as supplied in `__Gravitate_Center_Logo/`). It passes AA on white (4.88) and mist (4.56) but not on the blue tint (4.09), so text and buttons use `#126BA0`, the same hue slightly darkened, and the logo blue itself is kept for the logo and graphics. The orange accent does not come from the logo: it is a softer coral variant of the slide template's title orange (`#FD5427`, which read as too harsh on screen).
 
 | Role | Token | Hex | Used for |
 | --- | --- | --- | --- |
 | Primary deep blue | `--blue-deep` | `#08263A` | Headings, navigation, footer, strong bands (legacy, CTA, conversation) |
-| Secondary blue | `--blue` | `#1A6F9B` | Links, default buttons, icons (AA-safe shade of the template blue) |
+| Secondary blue | `--blue` | `#126BA0` | Links, default buttons, icons (logo blue darkened to pass AA on tints) |
 | Accent orange (coral) | `--orange` | `#F17A63` | Primary CTA ("Explore a partnership"), eyebrow rules, the "focus" highlight, active-nav underline, skip link |
-| Template blue | `--blue-brand` | `#238CBD` | Illustration lines and dots only, never text |
+| Logo blue | `--blue-brand` | `#1477B1` | The logo, illustration lines and dots; not body text |
 | Neutrals | `--white`, `--mist` | `#FFFFFF`, `#F3F8FB` | Backgrounds |
 
 Tonal variations (`--blue-dark`, `--blue-light`, `--blue-tint`, `--blue-line`, `--orange-dark`, `--orange-light`, `--orange-tint`, etc.) are tints and shades of the core colours only, defined in `src/styles/global.css`. The orange hover is lighter, not darker, so deep-blue text on it keeps its contrast. The coral is only 2.7:1 on white, so the active-nav and active-filter underlines (the only cue for that state) use `--orange-dark` `#D9553B` (3.7:1 on mist); elsewhere orange rules are decorative.
@@ -29,17 +29,17 @@ Blue dominates and orange is rationed. It appears on one button per view and as 
 | Body text `#253744` on white / mist | 12.29 / 11.49 |
 | Headings `#08263A` on white / mist | 15.57 / 14.56 |
 | Muted text `#4D5F6B` on white / mist | 6.64 / 6.20 |
-| Link `#1A6F9B` on white / mist | 5.54 / 5.18 |
-| White on blue button / hover | 5.54 / 7.51 |
+| Link `#126BA0` on white / mist / blue tint | 5.77 / 5.40 / 4.84 |
+| White on blue button / hover | 5.77 / 7.89 |
 | Deep blue on orange button / hover | 5.71 / 6.92 |
 | Body text `#E4EEF4` on deep blue | 13.22 |
 | Muted `#B3C7D4` on deep blue | 8.92 |
 | Light-blue link `#8CCBEA` on deep blue | 8.78 |
 | Orange on deep blue (numerals, footer link hover, focus ring) | 5.71 |
 | Active-state underline `#D9553B` on white / mist (non-text, 3:1) | 3.95 / 3.69 |
-| Template blue graphics on white (non-text, 3:1) | 3.78 |
+| Logo blue `#1477B1` on white / mist (logo, graphics) | 4.88 / 4.56 |
 
-Every text pair meets AA (4.5:1). `#1A6F9B` is never used for text on deep blue (2.8:1). `--blue-light` is used there instead.
+Every text pair meets AA (4.5:1). `#126BA0` is never used for text on deep blue (2.7:1); the logo is white there. `--blue-light` is used there instead.
 
 ## Page structure and the partnership journey
 

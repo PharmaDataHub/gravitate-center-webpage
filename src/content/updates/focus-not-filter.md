@@ -5,7 +5,7 @@ pubDate: 2026-11-11
 category: Insights
 draft: false
 image: ../../assets/updates/focus-not-filter/cover.png
-imageAlt: Diagram of a medicine leaflet in which one paragraph is highlighted in amber and moved to the top, while every other paragraph remains visible below it.
+imageAlt: Diagram of a medicine leaflet in which one paragraph is highlighted in coral and moved to the top, while every other paragraph remains visible below it.
 sources:
   - title: Gravitate-Health project factsheet (Innovative Health Initiative)
     url: https://www.ihi.europa.eu/projects-results/project-factsheets/gravitate-health
