@@ -13,16 +13,16 @@ export type Audience = {
 export const audiences: Audience[] = [
   {
     id: 'patients',
-    name: 'Patient organisations and communities',
+    name: 'Patients, your organisations and communities',
     contribute:
       'Lived experience, priorities and honest feedback that keep the work grounded in what people really need.',
     offer: [
       'Insight into the questions people actually have about their medicines',
       'Participation in co-design and testing',
-      'Routes to reach people who are often left out',
+      'Routes to reach people who are hard to reach and therefore often left out',
     ],
     value:
-      'A direct say in how medicines information is designed, and a shared platform to raise the issues your community cares about.',
+      'A direct say in how medicines information is designed and presented, and a shared platform to raise the issues you and your community care about.',
   },
   {
     id: 'healthcare',
@@ -32,7 +32,7 @@ export const audiences: Audience[] = [
     offer: [
       'Clinical and pharmaceutical expertise',
       'Implementation settings and workflows',
-      'Insight into conversations between professionals and patients',
+      'Insight into conversations and shared decision making between professionals and patients',
     ],
     value:
       'Information that supports, rather than complicates, your conversations with patients, shaped with your practical constraints in mind.',
@@ -54,20 +54,20 @@ export const audiences: Audience[] = [
     id: 'industry',
     name: 'The pharmaceutical industry and digital health companies',
     contribute:
-      'Technical and product expertise, and experience of producing and delivering approved information at scale.',
+      'Technical and product expertise, and experience of producing and delivering approved medicines information at scale.',
     offer: [
-      'Experience of producing approved product information',
+      'Experience of producing approved medicinal product information',
       'Engineering and product design capacity',
       'Real implementation challenges to learn from',
     ],
     value:
-      'A neutral, pre-competitive space to solve shared problems, align on standards and learn from patients and professionals directly.',
+      'A neutral, pre-competitive space to explore and solve shared problems, align on standards and learn from patients and professionals directly.',
   },
   {
     id: 'standards',
     name: 'Standards organisations, public bodies and policymakers',
     contribute:
-      'Standards, policy perspective and public-interest leadership that let good practice spread.',
+      'Standards, policy perspective and public-interest leadership that let good practice spread and prosper.',
     offer: [
       'Standards development and governance experience',
       'Policy and regulatory perspective',

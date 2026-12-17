@@ -8,7 +8,7 @@ Research date: 12 November 2026.
 
 | # | Item | Where | Current state |
 | --- | --- | --- | --- |
-| 1 | **Contact email**: a verified, monitored mailbox for partnership enquiries | `src/config/site.ts` → `contact.email` | `null`. Collaborate page and CTAs show "Contact details are on their way". Setting the email turns on `mailto:` links with a pre-filled subject and body, and adds an "If you email us" paragraph to the privacy page. |
+| 1 | **Contact email** | `src/config/site.ts` → `contact.email` | Resolved (Anne Moen, 16 Dec 2026): `gravitate-center@medisin.uio.no`. `mailto:` links and the privacy page's "If you email us" paragraph are on. Open suggestion: a Nettskjema interest form routed to this inbox. |
 | 2 | **Organisational identity**: legal name, legal form and registered country of the body behind Gravitate | Footer, privacy page, structured data | The site uses "Gravitate" and "centre" only. It makes no claim of NGO, charity, foundation or association status. The footer reads "© 2026 Gravitate". |
 | 3 | **Approval of public copy** by the people responsible for Gravitate, especially mission, vision, values and "Our relationship to Gravitate-Health" | `/about/`, `/`, `/our-focus/` | Drafted from the brief and public Gravitate-Health sources. |
 | 4 | **Repository settings**: Pages source set to GitHub Actions; decision on custom domain | GitHub settings | Not changed. Nothing has been pushed or deployed. |
@@ -19,7 +19,7 @@ Research date: 12 November 2026.
 | --- | --- | --- | --- |
 | Gravitate-Health ran 1 Nov 2020 – 30 Jun 2026 and is closed | Home, About, footer, News update | [CORDIS 945334](https://cordis.europa.eu/project/id/945334) ("project closed", end 30 June 2026); [IHI factsheet](https://www.ihi.europa.eu/projects-results/project-factsheets/gravitate-health) | The project site earlier described a 60-month duration and one secondary source gave Oct 2025. CORDIS is treated as authoritative. |
 | Funded through IMI2, grant agreement 945334; public–private partnership | About, News update | CORDIS, IHI factsheet | Funding amounts deliberately omitted. |
-| Coordinated by the University of Oslo, Pfizer as industry lead | **Not used** on public pages | CORDIS, project site | Omitted to avoid implying these organisations are Gravitate partners. |
+| Gravitate Center hosted at the University of Oslo | News update | Anne Moen's review, 16 Dec 2026 | Project coordination (UiO, Pfizer as industry lead) is still not stated on public pages. |
 | G-lens "focus (but not conceal or filter)" approved information | Home, About, Insights article | IHI factsheet wording | |
 | Personas: three end-user groups, six personas | Our focus (co-design) | IHI factsheet | |
 | Health literacy research among patient groups | Our focus (health literacy) | CORDIS results list (IBD health-literacy study, 2025) | Phrased generally. |

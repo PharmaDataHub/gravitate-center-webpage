@@ -13,7 +13,7 @@ export const site = {
   titleSuffix: 'Gravitate Center',
   tagline: 'Trusted health information, shaped with the people who use it.',
   description:
-    'Gravitate Center for Trusted Health Information is a community convener bringing patients, health professionals, researchers, the pharmaceutical industry and standards bodies together to make medicines information understandable, connected and trustworthy.',
+    'Gravitate Center for Trusted Health Information is a community convener bringing patients, health professionals, content providers, researchers, IT systems developers, compendia, the pharmaceutical industry and standards bodies together to make medicines information understandable, connected and trustworthy.',
   locale: 'en',
   ogLocale: 'en_GB',
 };
@@ -21,17 +21,15 @@ export const site = {
 /**
  * Contact details.
  *
- * LAUNCH BLOCKER: no contact address has been confirmed yet. While `email`
- * is null the site shows an honest "contact details coming soon" state
- * instead of a form or a guessed address. Set it to a verified, monitored
- * mailbox to enable "Email us" links across the site.
+ * `email` is the dedicated, monitored Gravitate Center inbox. Setting it to
+ * null brings back the "contact details coming soon" state across the site.
  */
 export const contact: {
   email: string | null;
   partnershipSubject: string;
   generalSubject: string;
 } = {
-  email: null,
+  email: 'gravitate-center@medisin.uio.no',
   partnershipSubject: 'Partnership enquiry – Gravitate Center',
   generalSubject: 'Enquiry – Gravitate Center',
 };
